@@ -1,52 +1,45 @@
-# Team 313 | Web and App Developer
+<div align="center">
 
-Websites, mobile apps, WhatsApp bots and IT solutions.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=180&section=header&text=TEAM%20313&fontColor=ffffff&fontSize=60" width="100%" alt="Team 313">
 
-**[Visit the live site](https://313hacker.com)** · [WhatsApp](https://wa.me/923494807155) · [Email](mailto:team313.dev@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=00FF41&center=true&vCenter=true&width=420&lines=%3E+Web+Developer;%3E+App+Developer;%3E+WhatsApp+Bot+Builder;%3E+Open+for+freelance+work_" alt="Web developer, app developer and WhatsApp bot builder">
 
-## What you will find
+<a href="https://313hacker.com"><img src="https://img.shields.io/badge/Portfolio-313hacker.com-00ff41?style=for-the-badge&labelColor=000000" alt="Portfolio"></a>
+<a href="https://wa.me/923494807155"><img src="https://img.shields.io/badge/WhatsApp-Hire_me-00ff41?style=for-the-badge&logo=whatsapp&logoColor=00ff41&labelColor=000000" alt="WhatsApp"></a>
+<a href="mailto:team313.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00ff41?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=000000" alt="Email"></a>
 
-| Section | Details |
+</div>
+
+```bash
+team313@dev:~$ whoami
+I build websites, mobile apps and WhatsApp bots for businesses.
+
+team313@dev:~$ cat services.txt
+[+] Web applications
+[+] App development
+[+] WhatsApp bots
+[+] IT solutions
+```
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00ff41" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=00ff41" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="JavaScript">
+<img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=00ff41" alt="PHP">
+<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00ff41" alt="Node.js">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" alt="GitHub">
+
+</div>
+
+## Live projects
+
+| Project | What it does |
 | --- | --- |
-| Services | Web applications, app development, WhatsApp bots, IT solutions |
-| Selected work | Agent Sales Desk, Max Digital Market, PhoneGuard |
-| AI and automation | A WhatsApp bot demo that runs in the browser |
-| Extras | Animated globe, particle background, guide robot |
+| [Portfolio](https://313hacker.com) | My services and work |
+| [Agent Sales Desk](https://agentsalesdesk.live) | Daily sales portal for Zong partner agents |
+| [Max Digital Market](https://maxdigitalmarket.com) | Member platform with shop, wallet and messaging |
 
-## Built with
-
-Plain HTML, CSS and JavaScript. No framework and no build step.
-
-```
-index.html        page content
-css/style.css     design
-js/app.js         animations and page behaviour
-js/demos.js       sales counter and bot demo
-js/content.js     add new projects here
-js/intro.js       3D globe
-js/robot.js       guide robot
-```
-
-## Run it locally
-
-Download the code and open `index.html` in a browser.
-
-## Add a project
-
-Edit the list in `js/content.js`:
-
-```js
-const PROJECTS=[{title:'My Shop', text:'Online store', url:'https://example.com'}];
-```
-
-## Work with me
-
-Send me what you need, your deadline and your budget.
-
-- WhatsApp: [+92 349 4807155](https://wa.me/923494807155)
-- Email: team313.dev@gmail.com
-- GitHub: [team313-bot-pk](https://github.com/team313-bot-pk)
-
----
-
-© Team 313. All rights reserved.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=100&section=footer" width="100%" alt="">
